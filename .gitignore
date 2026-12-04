@@ -1,0 +1,20 @@
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Secrets & local configs (never commit to public repo)
+.env
+.env.*
+*.key
+*.pem
+.credentials.yaml
+credentials.*
+
+# Dependencies & logs
+node_modules/
+*.log
